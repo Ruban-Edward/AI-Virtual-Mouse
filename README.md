@@ -1,69 +1,213 @@
-## AI-Virtual-Mouse
-> Developed an AI-based approach for controlling the mouse movement using Python and openCV with real-time camera that detects hand landmarks, tracks gesture patterns instead of a physical mouse.
+# 🖱️ AI Virtual Mouse
 
-## Dependencies  -
-> Please install all the required dependencies.
-* openCV
-* mediapipe
-* autopy
-* numpy
+Control your computer mouse using hand gestures powered by **Python**, **OpenCV**, and **MediaPipe**. This project uses real-time webcam input to detect hand landmarks and translate finger movements into mouse actions without requiring a physical mouse.
 
-## Installation
-<h3>Install Python</h3>
+![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python)
+![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-Hand%20Tracking-orange)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
-<h4>Install Python In your working System</h4>
-Version Python 3.8.0
+---
 
-   ```bash
-   https://www.python.org/downloads/release/python-380
-   ```
-<h3>Python Libraries</h3>
-<p>Open you COMMAND PROMPT in Administrator and Execute below commands</p>
+## 📌 Features
 
-<h4>1.  IMPORT CV2</h4>
+- 🖐️ Real-time hand tracking using MediaPipe
+- 🖱️ Control mouse cursor with finger movement
+- 👆 Gesture-based mouse clicking
+- ⚡ Smooth and responsive cursor movement
+- 📷 Uses a standard webcam
+- 💻 Cross-platform Python implementation
 
-   ```bash
-   pip install opencv-python
-   ```
+---
 
-<b>For image processing and drawing</b>
-   OpenCV is a Python library that allows you to perform image processing and computer vision tasks.
+## 🛠️ Built With
 
-<h4>2.  IMPORT NUMPY</h4>
+- Python 3.8+
+- OpenCV
+- MediaPipe
+- AutoPy
+- NumPy
 
-   ```bash
-   pip install numpy
-   ```
-   
-   Numpy is an Array used to perform a wide variety of mathematical operations on arrays. NumPy arrays are faster and more compact than Python lists
+---
 
-<h4>3.  IMPORT AUTOPY</h4>
+## 📂 Project Structure
 
-   ```bash
-   pip install autopy
-   ```
-   
-   <b>For controlling the mouse movement and click</b>
-   AutoPy is a simple, cross-platform GUI automation toolkit for Python. It includes functions for controlling the keyboard and mouse
+```
+AI-Virtual-Mouse/
+│
+├── AiVirtualMouseProject.py
+├── HandTrackingModule.py
+├── LICENSE.md
+├── README.md
+└── requirements.txt (optional)
+```
 
-<h4>4.  IMPORT MEDIAPIPE</h4>
+---
 
-   ```bash
-   pip install mediapipe
-   ```
-   
-   <b>For Hand Tracking</b>
-   Mediapipe is a cross-platform library developed by Google that provides amazing ready-to-use ML solutions for computer vision tasks. OpenCV library in python is a computer vision library that is widely used for image analysis, image processing, detection, recognition
-   
-   
-## Executing the Program
+## 🚀 Installation
 
-Run the ```AiVirtualMouseProject.py``` python file.
+### 1. Clone the Repository
 
-## Author 
+```bash
+git clone https://github.com/Ruban-Edward/AI-Virtual-Mouse.git
+cd AI-Virtual-Mouse
+```
 
--[@ruban-edward](https://github.com/Ruban-Edward)
+---
 
-## License
+### 2. Install Python
 
-[MIT license](LICENSE.md)
+Download and install **Python 3.8 or later**
+
+https://www.python.org/downloads/
+
+---
+
+### 3. Install Required Libraries
+
+```bash
+pip install opencv-python mediapipe autopy numpy
+```
+
+Or install individually:
+
+```bash
+pip install opencv-python
+pip install mediapipe
+pip install autopy
+pip install numpy
+```
+
+---
+
+## ▶️ Run the Project
+
+Execute the main Python file:
+
+```bash
+python AiVirtualMouseProject.py
+```
+
+Allow your webcam access when prompted.
+
+---
+
+## 🖐️ Gesture Controls
+
+| Gesture | Action |
+|----------|--------|
+| Index Finger Up | Move Mouse Cursor |
+| Index + Middle Finger | Click / Interaction *(depending on implementation)* |
+| Other Gestures | Extendable for custom actions |
+
+> The available gestures may vary depending on your implementation.
+
+---
+
+## ⚙️ How It Works
+
+1. Captures live video from the webcam.
+2. Detects hand landmarks using **MediaPipe Hands**.
+3. Tracks fingertip positions.
+4. Maps finger movement to screen coordinates.
+5. Uses **AutoPy** to control the operating system's mouse.
+6. Recognizes gestures for mouse actions.
+
+---
+
+## 📦 Dependencies
+
+- OpenCV
+- MediaPipe
+- AutoPy
+- NumPy
+
+Install all dependencies using:
+
+```bash
+pip install -r requirements.txt
+```
+
+or
+
+```bash
+pip install opencv-python mediapipe autopy numpy
+```
+
+---
+
+## 📸 Demo
+
+You can add screenshots or GIFs here.
+
+Example:
+
+```
+assets/demo.gif
+assets/screenshot.png
+```
+
+---
+
+## 💡 Future Improvements
+
+- Right Click
+- Double Click
+- Drag and Drop
+- Scroll Gesture
+- Volume Control
+- Brightness Control
+- Multi-hand Support
+- Gesture Customization
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new feature branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push to your branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+## 👨‍💻 Author
+
+**Ruban Edward**
+
+GitHub:
+https://github.com/Ruban-Edward
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+See the **LICENSE.md** file for details.
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub!
+
+It helps others discover the project and motivates future improvements.
